@@ -1,0 +1,3 @@
+# Security boundaries
+
+Local demonstration only. Do not expose the HTTP service to the internet. The server binds to loopback; origin checks and request limits are demonstration controls, not production authentication. No AWS credentials, cloud deployment configuration or real customer data are needed. Cost figures are simulated estimates, not billing records. Automated checks do not prove absence of secrets or vulnerabilities. Review all tracked files and repository history before changing visibility. Report issues privately to the repository owner. Do not include credentials or customer data in reports.
