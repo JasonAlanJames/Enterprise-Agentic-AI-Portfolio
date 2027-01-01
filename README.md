@@ -1,4 +1,4 @@
-# LOOPP | AI Solutions Engineering Portfolio
+﻿# Enterprise Agentic AI | AI Solutions Engineering Portfolio
 
 **Jason James - Software Engineer / AI Solutions Engineer**
 
@@ -33,3 +33,4 @@ flowchart TD
 Original modules demonstrate bounded context, evidence retrieval, authorization, replay rejection, trace filtering, pricing calculations and speech coordination. The portfolio uses synthetic data, deterministic vectors and simulated provider behavior. It does not invoke an LLM, synthesize live audio, execute financial transactions or reproduce the production deployment.
 
 See [source provenance](PROVENANCE.md) and [security boundaries](SECURITY.md).
+
