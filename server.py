@@ -37,5 +37,5 @@ class Handler(BaseHTTPRequestHandler):
         self.reply(status,json.dumps(result).encode(),'application/json')
 
 if __name__ == '__main__':
-    print('LOOPP local demo: http://127.0.0.1:8768',flush=True)
+    print('Enterprise Agentic AI local demo: http://127.0.0.1:8768',flush=True)
     HTTPServer(('127.0.0.1',8768),Handler).serve_forever()

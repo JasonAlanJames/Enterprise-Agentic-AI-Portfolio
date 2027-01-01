@@ -38,13 +38,13 @@ def estimate_model_cost(usage: dict[str, object] | None, stored: object) -> str 
         return None
     if tier != 'standard' or stored.get('cache_mode') != 'none':
         return None
-    if os.getenv('LOOPP_OBS_PRICE_VERIFIED') != '1':
+    if os.getenv('ENTERPRISE_AI_OBS_PRICE_VERIFIED') != '1':
         return None
-    if (model != os.getenv('LOOPP_OBS_PRICE_MODEL_ID') or
-            region != os.getenv('LOOPP_OBS_PRICE_REGION') or
-            tier != os.getenv('LOOPP_OBS_PRICE_TIER')):
+    if (model != os.getenv('ENTERPRISE_AI_OBS_PRICE_MODEL_ID') or
+            region != os.getenv('ENTERPRISE_AI_OBS_PRICE_REGION') or
+            tier != os.getenv('ENTERPRISE_AI_OBS_PRICE_TIER')):
         return None
-    a, b = _rate(os.getenv('LOOPP_OBS_PRICE_INPUT_PER_MILLION')), _rate(os.getenv('LOOPP_OBS_PRICE_OUTPUT_PER_MILLION'))
+    a, b = _rate(os.getenv('ENTERPRISE_AI_OBS_PRICE_INPUT_PER_MILLION')), _rate(os.getenv('ENTERPRISE_AI_OBS_PRICE_OUTPUT_PER_MILLION'))
     if a is None or b is None:
         return None
     input_tokens, output_tokens = usage.get('input_tokens'), usage.get('output_tokens')

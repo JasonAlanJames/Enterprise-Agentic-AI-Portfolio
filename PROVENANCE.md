@@ -1,6 +1,6 @@
 # Source provenance
 
-Original LOOPP-derived modules:
+Original enterprise AI engineering modules:
 
 - `original/conversation_context.py`
 - `original/guarded_tool_execution.py`

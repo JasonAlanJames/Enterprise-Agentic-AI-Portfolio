@@ -35,7 +35,7 @@ class SpeechDisposition(str, Enum):
 
 # Approved server-owned text. No model text may be substituted here.
 _REFUSAL = (
-    "That action is not available through LOOPP Chat or Voice. "
+    "That action is not available through Enterprise Agentic AI Chat or Voice. "
     "Use the separate authorized demonstration support workflow."
 )
 _CAPABILITIES = (
